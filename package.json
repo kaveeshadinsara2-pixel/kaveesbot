@@ -1,7 +1,7 @@
 {
   "name": "Kdex_5",
   "version": "1.0.0",
-  "description": "bot for wsp from kavee",
+  "description": "Not For WSP. ",
   "main": "index.js",
   "scripts": {
     "start": "pm2 start index.js --deep-monitoring --attach --name Kdex_5",
